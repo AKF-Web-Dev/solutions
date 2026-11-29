@@ -1,7 +1,7 @@
 :root {
   --header-background: #0b253e;
   --header-font-color: #fcd314;
-  --cards-header-background: #d8e8fd;
+  --cards-header-background: #d8e8fdc9;
   --card-1-background: #dfecfe;
   --card-1-border: #0971fc;
   --card-2-background: #eee6fd;
@@ -17,6 +17,7 @@
   --card-5: #05b8c6;
   --card-6: #f95eb4;
   --logo-color: #0f88fd;
+  --card-background: #fcfdfde1;
 }
 
 /* Universal style */
@@ -81,4 +82,34 @@ header {
 .header-logo span {
   font-size: 2rem;
   font-weight: bold;
+}
+
+main {
+  width: 100%;
+  display: flex;
+  padding: 2rem 0;
+  gap: 2rem;
+}
+
+.card-1,
+.card-2 {
+  width: 50%;
+  height: 20rem;
+  background-color: var(--card-background);
+  border-radius: 1.4rem;
+}
+
+.card-1 .card-header,
+.card-2 .card-header {
+  height: 5rem;
+  background-color: var(--cards-header-background);
+  border-top-left-radius: 1.4rem;
+  border-top-right-radius: 1.4rem;
+  display: flex;
+  align-items: center;
+  padding-left: 2rem;
+  font-family: Arial, Helvetica, sans-serif;
+}
+h4 {
+  font-size: 3rem;
 }
