@@ -40,8 +40,10 @@ header {
   height: 12%;
   background-color: var(--header-background);
   border-radius: 1.5rem;
-  display: flex;
   color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 15rem;
 }
 
 .header-content h1,
@@ -52,4 +54,9 @@ header {
 
 .h1-span {
   color: var(--header-font-color);
+}
+
+.header-content p,
+.p-span {
+  font-size: 2rem;
 }
