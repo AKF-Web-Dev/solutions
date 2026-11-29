@@ -85,15 +85,16 @@ header {
 }
 
 main {
+  padding-top: 2rem;
   width: 100%;
   display: flex;
-  padding: 2rem 0;
+  justify-content: space-between;
   gap: 2rem;
 }
 
 .card-1,
 .card-2 {
-  width: 50%;
+  width: 49%;
   height: 20rem;
   background-color: var(--card-background);
   border-radius: 1.4rem;
