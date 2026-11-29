@@ -1,0 +1,19 @@
+:root {
+  --header-background: #0b253e;
+  --header-font-color: #fcd314;
+  --cards-header-background: #d8e8fd;
+  --card-1-background: #dfecfe;
+  --card-1-border: #0971fc;
+  --card-2-background: #eee6fd;
+  --card-2-border: #8b43ee;
+  --card-3-background: #eafeee;
+  --card-3-border: #3bb062;
+  --card-4-background: #fdedd3;
+  --card-4-border: #fb9830;
+  --card-A: #056efd;
+  --card-B: #2cab51;
+  --card-C: #8a2dde;
+  --card-D: #f27a12;
+  --card-5: #05b8c6;
+  --card-6: #f95eb4;
+}
