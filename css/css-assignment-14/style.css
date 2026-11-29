@@ -32,7 +32,7 @@ html {
 body {
   height: 100vh;
   width: 100vw;
-  padding: 20px;
+  padding: 20px 150px 0px 150px;
 }
 
 /* Header style */
@@ -79,5 +79,6 @@ header {
 }
 
 .header-logo span {
-  font-size: 1.8rem;
+  font-size: 2rem;
+  font-weight: bold;
 }
