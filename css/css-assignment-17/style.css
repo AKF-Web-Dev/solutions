@@ -1,0 +1,76 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+}
+
+/* Road container */
+.road-container {
+  height: 400px;
+  width: 100%;
+  padding: 15px 0;
+  background-color: rgba(0, 0, 0, 0.688);
+}
+
+.road-sub-container {
+  height: 100%;
+  width: 100%;
+  border-top: 5px solid #fff;
+  border-bottom: 5px solid #fff;
+}
+
+.line-1,
+.line-2 {
+  height: 180px;
+  display: flex;
+  align-items: flex-end;
+  padding: 0 20px;
+}
+
+.line-1 {
+  border-bottom: 5px dashed #fff;
+}
+
+.line-2 {
+  flex-direction: row-reverse;
+  transform: scaleX(-1);
+  justify-content: flex-end;
+}
+.line-1 i,
+.line-2 i {
+  font-size: 5rem;
+}
+
+.line-1 i {
+  color: lightcyan;
+  animation: car1 2s linear infinite;
+}
+
+.line-2 i {
+  color: lightsalmon;
+  animation: car2 2s linear infinite;
+}
+
+@keyframes car1 {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(1500px);
+  }
+}
+
+@keyframes car2 {
+  from {
+    transform: translateX(0);
+  }
+  to {
+  }
+}
