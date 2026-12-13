@@ -1,0 +1,14 @@
+:root {
+  --header-background: #0f2019;
+  --header-font-color: #7ee0a0;
+  --main-background: #efede6;
+  --icon-background: #e3f6ea;
+}
+
+*,
+html {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-size: 10px;
+}
